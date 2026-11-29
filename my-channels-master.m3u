@@ -18483,3 +18483,8 @@ http://s7.merlive.am/Mult/index.m3u8
 https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="🎬 মুভি (গ্লোবাল) 2",AXN Asia Indonesia (720p)
 http://103.165.207.108:8000/play/a00n/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gdpvKpS/cropped-Asset-1.png" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",Way TV (1080p)
+https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HM4xy4G.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",Top Secret (576p)
+http://s7.merlive.am/sovershennosekretno/index.m3u8
