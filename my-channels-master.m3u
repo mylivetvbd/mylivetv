@@ -18488,3 +18488,6 @@ http://103.165.207.108:8000/play/a00n/index.m3u8
 https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HM4xy4G.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",Top Secret (576p)
 http://s7.merlive.am/sovershennosekretno/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://primired.vercel.app/imgs/primired-logo.png" group-title="🎬 মুভি (গ্লোবাল) 2",Primired (1080p) [Not 24/7]
+https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
