@@ -18517,3 +18517,8 @@ https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
 https://sankofasoftcloudstream.site/live/amenuvevetv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xN3thUv.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",China en Vivo (1080p)
 https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/k8QBM5W.png" group-title="🎬 মুভি (গ্লোবাল) 2",IBM Soul TV (1080p)
+https://playtv4k.live/live/ibmsoultv/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="🧒 কিডস (গ্লোবাল)",Disney Channel EMEA (576p)
+http://5.57.74.130/Disney/index.m3u8
