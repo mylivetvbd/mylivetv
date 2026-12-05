@@ -18539,3 +18539,12 @@ https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
 https://nord.ayakkabiparti.lol/bbc/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/38yMv7L.png" group-title="🎬 মুভি (গ্লোবাল) 2",Kinoman (576p)
 http://185.121.1.163:8083/Kinoman/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.eglisemeiemali.org/wp-content/uploads/2024/01/logo-MEIE2023.png" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",Meie TV Mali (1080p)
+https://meietv.eglisemeiemali.org/hls/meie.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YLQRnXt.png" group-title="🎬 হিন্দি মুভি",Bollywood HD (1080p)
+http://185.121.1.163:8083/Bollywood/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",Rahe Nejat TV (720p)
+https://hls.rahenejat.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7VYJStp.png" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",Alfath Sonnah TV (1080p)
+https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8
