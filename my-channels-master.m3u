@@ -18626,3 +18626,20 @@ https://live.antenna-tv.com/monstry/index.m3u8
 https://live.antenna-tv.com/mafiya/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wnVEvRM.png" group-title="🎬 মুভি (গ্লোবাল) 2",Alfa Dramas (720p)
 https://av.hellasnet.tv/rst/alf/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Arena_Racing_Company_logo.png/960px-Arena_Racing_Company_logo.png" group-title="🏎️ রেসিং",European Racing Channel
+http://144.2.90.144:8001/1:0:19:1F0E:2E:55:300000:0:0:0
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" group-title="🎬 হিন্দি মুভি",Sony Movies Latin America (1080p)
+https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058" group-title="🧒 কিডস (গ্লোবাল)",Tooncast Brasil (480p)
+https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://botflixkids.com/assets/img/bk-badge-160.webp" group-title="🧒 কিডস (গ্লোবাল)",Botflix Kids (1080p)
+https://hls.botflix.tv/kids/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mRsnztA.png" group-title="🥊 ফাইট স্পোর্টস",FightBox Rossiya
+http://194.213.121.1:4321/udp/228.0.0.229:1234
+#EXTINF:-1 tvg-logo="https://i.imgur.com/I0JJySN.png" group-title="🎬 মুভি (গ্লোবাল) 2",Paramount Network (Netherlands)
+http://195.184.91.188:8080/play/14/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ECro8Ah.png" group-title="🧒 কিডস (গ্লোবাল)",Pixel TV (720p)
+https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mkuXxRK.png" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",Fajar TV (720p) [Not 24/7]
+http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8
