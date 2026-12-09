@@ -18643,3 +18643,14 @@ http://195.184.91.188:8080/play/14/index.m3u8
 https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/mkuXxRK.png" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",Fajar TV (720p) [Not 24/7]
 http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RHG9L5h.png" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",MaEzer Semay TV (1080p)
+https://vdo6.instainternet.com:3950/live/uzbtmfpnlive.m3u8
+#EXTINF:-1 tvg-logo="https://sunnahmediagroupe.com/logo.webp" group-title="🕌 ইসলামিক (গ্লোবাল)",Ahlou Sunnah TV
+https://tv.sunnahmediagroupe.com/index.m3u8
+#EXTINF:-1 tvg-logo="https://riahstudio.github.io/riah-tv/logo-512.png" group-title="🎬 মুভি (গ্লোবাল) 2",Riah TV (720p)
+https://tv.riahstudio.com/live.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Peo1QiZ.png" group-title="🎬 মুভি (গ্লোবাল) 2",AXN Black (United States) Romania (576i)
+http://92.83.151.161:8808/play/a053/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="🎬 মুভি (গ্লোবাল) 2",AXN CEE Romania HD (1080i)
+http://92.83.151.161:8808/play/a049/index.m3u8
