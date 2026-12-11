@@ -18659,3 +18659,12 @@ http://92.83.151.161:8808/play/a049/index.m3u8
 http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/emH1BgC.png" group-title="🎬 মুভি (গ্লোবাল) 2",Kinoteatr (576p)
 http://185.121.1.163:8083/Kinoteatr/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",National Geographic (Romania) HD (1080i)
+http://92.83.151.161:8808/play/a042/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vNfjW6Y.png" group-title="🎬 মুভি (গ্লোবাল) 2",Memorias TV Film (1080p)
+http://190.60.41.52:25000/play/a052/index.m3u8
+#EXTINF:-1 tvg-logo="https://neotch.com/wp-content/uploads/2019/11/story1-e1756948119273-720x720.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",Horizons Wild (1080p)
+http://190.60.41.52:25000/play/a05m/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ONkLzdn.jpg" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",TV Ipiales (720p)
+https://server.asilivehd.com/live/tvipiale.m3u8
