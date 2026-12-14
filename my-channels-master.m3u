@@ -18685,3 +18685,14 @@ http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
 https://ca1.buximedia.com/coa/alkalema/index.m3u8
 #EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/feelgood1_ee5753ba4b.png" group-title="🎬 মুভি (গ্লোবাল) 2",FreeTV Movies Feel Good
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/STmIWSa.png" group-title="🎬 মুভি (গ্লোবাল) 2",beIN Movies 3 Drama (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SmAq8yM.png" group-title="🎬 মুভি (গ্লোবাল) 2",beIN Movies 1 Premiere (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jMGd93V.png" group-title="🎬 মুভি (গ্লোবাল) 2",beIN Movies 2 Action (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tXcy50t.png" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",Pax TV
+http://213.163.13.122:1559/udp/239.1.10.10:2000
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CjFA3mj.png" group-title="🎬 মুভি (গ্লোবাল) 2",beIN Movies 4 Family (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
