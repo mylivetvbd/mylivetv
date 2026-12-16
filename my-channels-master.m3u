@@ -18731,3 +18731,18 @@ https://streaming.sattvgo.com.br/HBO/playlist.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cZWoJWD.png" group-title="🎬 মুভি (গ্লোবাল) 2",Cinemax (Brazil) (720p)
 https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ygywH3O.png" group-title="🎬 মুভি (গ্লোবাল) 2",OSN Movies Hollywood (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BGypWYj.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",OSN Mezze (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600" group-title="🎬 মুভি (গ্লোবাল) 2",TCM Middle East (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Iozv4tT.png" group-title="🎬 মুভি (গ্লোবাল) 2",Cine.Ar (1080p)
+http://200.50.155.180:8010/play/a0h12/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",Animal Planet Europe (540p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/hOSHO1T.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",Urban Docs (720p)
+https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",Animal Planet (Brazil) HD (720p)
+https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8
