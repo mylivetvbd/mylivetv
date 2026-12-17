@@ -18746,3 +18746,12 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
 https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",Animal Planet (Brazil) HD (720p)
 https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png" group-title="🎬 মুভি (গ্লোবাল) 2",HBO Signature Latin America (1080p)
+https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3QIHh2V.png" group-title="🎬 মুভি (গ্লোবাল) 2",HBO 3 (Poland) (1080p)
+http://185.227.34.179:8080/hbo-3-hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zokC3gO.png" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",Paighan TV
+https://cdn4.mjunoon.tv:8087/streamtest/107M/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",Animal Planet (United Kingdom) (720p)
+http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
