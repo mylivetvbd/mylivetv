@@ -18755,3 +18755,14 @@ http://185.227.34.179:8080/hbo-3-hd/index.m3u8
 https://cdn4.mjunoon.tv:8087/streamtest/107M/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",Animal Planet (United Kingdom) (720p)
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/BHZw3PK.jpeg" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",Luz Divina TV (1080p) [Not 24/7]
+https://streamtv.wnetwork.app/luzdivinatv.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="🎬 হিন্দি মুভি",Sony Channel Andes HD (1080p)
+https://cdnbarinas.tvzamora.com/sony/index.m3u8
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/movies_drama_a61206165b.webp" group-title="🎬 মুভি (গ্লোবাল) 2",FreeTV Movies Drama
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_drama/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cms.freetv.tv/uploads/movies_horror_c9da326579.webp" group-title="🎬 মুভি (গ্লোবাল) 2",FreeTV Movies Horror
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_horror/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="🎬 হিন্দি মুভি",Sony Channel (Mexico) (720p)
+https://streaming.onnethn.com/SONY_HD/index.m3u8
