@@ -18781,3 +18781,20 @@ http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
 https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Mariavision/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oKPQX1q.png" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",New Media TV (720p)
 https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:nmtvuk.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",Love Nature Czechia
+http://88.212.15.50/live/test_lovenature/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/IWEOuwZ.png" group-title="🏎️ রেসিং",TV4 Motor (720p)
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_motor/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ef/TV4_Fakta_Logo_2023.svg" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",TV4 Fakta (1080p)
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_fakta/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",History (Mexico) (720p)
+https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZW4rCG1.png" group-title="🎾 টেনিস",TV4 Tennis (1080p)
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jUfRz3L.png" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",Poder de Dios TV (1080p)
+http://186.33.57.100:8000/play/a2h1/index.m3u8
+#EXTINF:-1 tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",Love Nature 4K Czechia
+http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",National Geographic (Sweden) (1080p)
+http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8
