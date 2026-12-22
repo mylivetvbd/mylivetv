@@ -18798,3 +18798,16 @@ http://186.33.57.100:8000/play/a2h1/index.m3u8
 http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",National Geographic (Sweden) (1080p)
 http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Oxygen_TV_%282017_Logo%29.svg/960px-Oxygen_TV_%282017_Logo%29.svg.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",Oxygen True Crime (720p)
+http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RsKKULI.png" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",Kalemeh TV
+https://klmhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",Investigation Discovery Europe (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",American Heroes Channel (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/WFXhE8f.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",Canal+ Docs (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/taGdzLe.png" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",CVC (1080p)
+http://190.181.61.93:8000/play/a00p/index.m3u8
