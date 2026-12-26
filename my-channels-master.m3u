@@ -18821,3 +18821,6 @@ https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hW4g2oe.png" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",GOD TV USA (720p)
 https://ott.god.tv/live/us/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pX4U9OG.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",DocuBox Russia
+http://194.213.121.1:4321/udp/228.0.0.226:1234
