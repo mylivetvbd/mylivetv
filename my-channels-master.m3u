@@ -18824,3 +18824,6 @@ https://ott.god.tv/live/us/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pX4U9OG.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",DocuBox Russia
 http://194.213.121.1:4321/udp/228.0.0.226:1234
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZxknutA.png" group-title="🎬 হিন্দি মুভি",Zee Aflam (576p)
+http://edge02.cdn.omxx.net/live/in/in/zee/zee_aflam/index.m3u8
