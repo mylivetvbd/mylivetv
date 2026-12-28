@@ -18827,3 +18827,10 @@ http://194.213.121.1:4321/udp/228.0.0.226:1234
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZxknutA.png" group-title="🎬 হিন্দি মুভি",Zee Aflam (576p)
 http://edge02.cdn.omxx.net/live/in/in/zee/zee_aflam/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/hW4g2oe.png" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",GOD TV (1080p)
+https://hlspackager.akamaized.net/live/DB/0413_GOD_TV/HLS/0413_GOD_TV.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Four_logo_2021.svg/960px-BBC_Four_logo_2021.svg.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",BBC Four (1080p)
+http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4kU1VNx.png" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",KICC TV (1080p)
+https://hlspackager.akamaized.net/live/DB/KICC_TV/HLS/KICC_TV.m3u8
