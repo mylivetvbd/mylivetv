@@ -18834,3 +18834,14 @@ https://hlspackager.akamaized.net/live/DB/0413_GOD_TV/HLS/0413_GOD_TV.m3u8
 http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4kU1VNx.png" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",KICC TV (1080p)
 https://hlspackager.akamaized.net/live/DB/KICC_TV/HLS/KICC_TV.m3u8
+
+#EXTINF:-1 tvg-logo="https://tv.justgospelrtv.co.za/logo" group-title="✝️ খ্রিস্টান (গ্লোবাল)",JustGospel TV (720p)
+https://tv.justgospelrtv.co.za/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",National Geographic (United States) (1080p)
+http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
+#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ANIMAL_PLANET/images/LOGO_HD/image.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",Animal Planet (India) (576p)
+http://45.251.32.131:8096/ANIMAL_PLANET/index.m3u8
+#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ANIMAL_PLANET/images/LOGO_HD/image.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",Animal Planet (India) HD (1080p)
+http://45.251.32.131:8096/ANIMAL_PLANET_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INVESTIGATION_DISCOVERY/images/LOGO_HD/image.png" group-title="🎥 ডকুমেন্টারি (গ্লোবাল)",Investigation Discovery (India) HD (1080p)
+http://45.251.32.131:8096/INVESTIGATION_DISCOVERY_HD/index.m3u8
