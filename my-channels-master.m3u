@@ -18850,3 +18850,12 @@ http://45.251.32.131:8096/INVESTIGATION_DISCOVERY_HD/index.m3u8
 https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-english/hls-ts/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/aVts0sz.png" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",MTA2 Europe (1080p)
 https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta2_europe/prod_mta2_europe-origin-v1/index-hls.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bwAuFgx.png" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",ESNE TV
+http://45.130.161.15:8000/play/a01n/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CkC7nPS.png" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",K-TV English (1080p)
+https://hlspackager.akamaized.net/live/DB/0512_KTV_HB13_05/HLS/0512_KTV_HB13_05.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2Fhbmdk.png" group-title="🛐 ধর্মীয় (গ্লোবাল) 2",K-TV (Germany) (1080p)
+https://a19bf41486254a3485a864c8b0c14fe1.msvdn.net/live/S28743697/LpD0q2aoyujI/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/i8mgI5S.png" group-title="✝️ খ্রিস্টান (গ্লোবাল)",Enlace TBN
+http://45.130.161.15:8000/play/a02c/index.m3u8
